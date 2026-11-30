@@ -29,3 +29,12 @@ export const HERO_POSTER = driveImg(DRIVE_FOLDERS.espaces[0], 1920);
 // Moteur de réservation Nozoul
 export const NOZOUL_BOOKING_URL =
   'https://dar-ba-labzioui.nozoul.ma/#/be/5088ac11-f29f-4eff-bf9d-4281884e42e5/book';
+
+// Nouvelles photos (30/11/2026) : terrasse, salons, patio/escaliers, repas, détails.
+export const NEW_PHOTOS = {
+  terrasse: ['/assets/photos/terrasse/terrasse-01.jpg', '/assets/photos/terrasse/terrasse-02.jpg', '/assets/photos/terrasse/terrasse-03.jpg', '/assets/photos/terrasse/terrasse-04.jpg', '/assets/photos/terrasse/terrasse-05.jpg', '/assets/photos/terrasse/terrasse-06.jpg', '/assets/photos/terrasse/terrasse-07.jpg'],
+  salons: ['/assets/photos/salons/salons-01.jpg', '/assets/photos/salons/salons-02.jpg', '/assets/photos/salons/salons-03.jpg', '/assets/photos/salons/salons-04.jpg', '/assets/photos/salons/salons-05.jpg', '/assets/photos/salons/salons-06.jpg'],
+  patio: ['/assets/photos/patio/patio-01.jpg', '/assets/photos/patio/patio-02.jpg', '/assets/photos/patio/patio-03.jpg', '/assets/photos/patio/patio-04.jpg', '/assets/photos/patio/patio-05.jpg', '/assets/photos/patio/patio-06.jpg', '/assets/photos/patio/patio-07.jpg'],
+  repas: ['/assets/photos/repas/repas-01.jpg', '/assets/photos/repas/repas-02.jpg', '/assets/photos/repas/repas-03.jpg', '/assets/photos/repas/repas-04.jpg'],
+  details: ['/assets/photos/details/details-01.jpg', '/assets/photos/details/details-02.jpg', '/assets/photos/details/details-03.jpg', '/assets/photos/details/details-04.jpg', '/assets/photos/details/details-05.jpg'],
+} as const;

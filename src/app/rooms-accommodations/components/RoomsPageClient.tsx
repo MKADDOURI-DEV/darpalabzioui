@@ -68,6 +68,8 @@ export default function RoomsPageClient() {
               'Petit-déjeuner continental sur demande',
               'Serviettes et linge de lit fournis',
               'Salle de bain privative',
+              'Chambres non-fumeurs',
+              'Vue sur la cour intérieure',
               'Accueil chaleureux 24h/24',
               'Conseils et recommandations locales',
               'Navette aéroport sur demande',

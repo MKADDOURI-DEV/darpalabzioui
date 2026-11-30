@@ -4,7 +4,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import PublicNav from '@/components/PublicNav';
 import PublicFooter from '@/components/PublicFooter';
 import AppImage from '@/components/ui/AppImage';
-import { driveImg, DRIVE_FOLDERS, ROOM_FOLDERS } from '@/lib/driveImages';
+import { driveImg, DRIVE_FOLDERS, ROOM_FOLDERS, NEW_PHOTOS } from '@/lib/driveImages';
 import { X, ChevronLeft, ChevronRight, ZoomIn } from 'lucide-react';
 import type { Locale } from '@/lib/i18n';
 
@@ -46,13 +46,31 @@ const GALLERY_IMAGES: GalleryImage[] = [
     category: 'chambres',
     span: 'normal',
   })),
+  ...(Object.entries(NEW_PHOTOS) as [string, readonly string[]][]).flatMap(([group, list]) =>
+    list.map((src, i): GalleryImage => ({
+      src: driveImg(src, 1600),
+      alt: `${GROUP_ALT[group]}, photo ${i + 1}`,
+      category: group === 'terrasse' ? 'terrasse' : 'espaces',
+      span: 'normal',
+    }))
+  ),
 ];
 
+
+
+const GROUP_ALT: Record<string, string> = {
+  terrasse: 'Terrasse du Riad Dar Pa Labzioui',
+  salons: 'Salon marocain du Riad Dar Pa Labzioui',
+  patio: 'Patio et escaliers du Riad Dar Pa Labzioui',
+  repas: 'Cuisine marocaine au Riad Dar Pa Labzioui',
+  details: 'Ambiance et détails du Riad Dar Pa Labzioui',
+};
 
 const CATEGORIES = [
 { key: 'all', labelFr: 'Tout voir', labelEn: 'All', labelAr: 'الكل' },
 { key: 'chambres', labelFr: 'Chambres', labelEn: 'Rooms', labelAr: 'الغرف' },
-{ key: 'espaces', labelFr: 'Espaces du riad', labelEn: 'Riad spaces', labelAr: 'فضاءات الرياض' }];
+{ key: 'espaces', labelFr: 'Espaces du riad', labelEn: 'Riad spaces', labelAr: 'فضاءات الرياض' },
+{ key: 'terrasse', labelFr: 'Terrasse', labelEn: 'Terrace', labelAr: 'السطح' }];
 
 
 
