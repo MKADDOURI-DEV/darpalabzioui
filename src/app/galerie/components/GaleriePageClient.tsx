@@ -143,7 +143,7 @@ export default function GaleriePageClient() {
       {/* Hero Banner */}
       <div className="relative h-64 md:h-80 overflow-hidden">
         <AppImage
-          src="https://lh3.googleusercontent.com/d/19sM8ynyE_x8HjNafF3mzghWC_jool6yK=w1920"
+          src="/assets/photos/espaces/dsc4091.jpg"
           alt="Vue du patio du Riad Dar Pa Labzioui"
           fill
           priority

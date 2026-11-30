@@ -2,42 +2,23 @@
  * Photos hébergées sur Google Drive (dossier partagé "anyone with the link").
  * Pour changer le mapping chambre -> dossier, modifier uniquement ce fichier.
  */
-export const driveImg = (id: string, width = 1600) =>
-  `https://lh3.googleusercontent.com/d/${id}=w${width}`;
+export const driveImg = (src: string, width = 1600) =>
+  src.startsWith('/') ? src : `https://lh3.googleusercontent.com/d/${src}=w${width}`;
 
-// Dossiers Drive: Photos/1, Photos/2, Photos/3, Photos/4, Photos/Espaces Riad
+// Photos locales (public/assets/photos). folderN = dossier N du zip fourni.
 export const DRIVE_FOLDERS = {
-  folder1: [
-    '1WzJy8st8kA_vvf3_nhT0b909rNFphicA', // _DSC3865
-    '1lhx9EFJqZkaPXnVfb1xAMIFvgnQZs9TQ', // _DSC3928
-    '1wXv02BGgYa0j-07COsBMWCPIDyPJ-whk', // _DSC3915
-  ],
-  folder2: [
-    '1b5G9bs4Rwk55zzTsR28HYX6kBJLX9KEe', // _DSC3962
-    '121ftbGJGLYlh8hm06fnk068F_AvPMU2k', // _DSC3965
-  ],
-  folder3: [
-    '1tuWw-JJTfs6PlN3GdNreQOTypy_ayNZd', // _DSC4070
-    '1GRtI-v5RmowwSp1jkSIAv4BIugimqqdd', // _DSC4061
-    '1OMGfw7ivv9QzgAOFVsr-787EtL2gb1rI', // _DSC4082
-  ],
-  folder4: [
-    '1R3wlPxJ30CG22C6fKz7j89-peTwnH5-v', // _DSC3980
-    '1s120oQ9TBxwsidapJQMofJLvtc0IfN42', // _DSC3995
-  ],
-  espaces: [
-    '19sM8ynyE_x8HjNafF3mzghWC_jool6yK', // _DSC4091
-    '1JpmckJpMB6gIMRMNkDNr7ANGC7SRlSHk', // _DSC4109
-    '1pvRUYWyIzTQBAbbiz326AGR8Pmxx1n_o', // _DSC4129
-    '1kTpZlCYNj0P_KqMvzaV6a89v7QK18HhV', // _DSC4147
-  ],
+  folder1: ['/assets/photos/1/dsc3865.jpg','/assets/photos/1/dsc3915.jpg','/assets/photos/1/dsc3928.jpg','/assets/photos/1/dsc3934.jpg'],
+  folder2: ['/assets/photos/2/dsc3962.jpg','/assets/photos/2/dsc3965.jpg'],
+  folder3: ['/assets/photos/3/dsc3980.jpg','/assets/photos/3/dsc3995.jpg','/assets/photos/3/dsc4007.jpg','/assets/photos/3/dsc4028.jpg','/assets/photos/3/dsc4049.jpg'],
+  folder4: ['/assets/photos/4/dsc4082.jpg','/assets/photos/4/dsc4070.jpg','/assets/photos/4/dsc4061.jpg'],
+  espaces: ['/assets/photos/espaces/dsc4091.jpg','/assets/photos/espaces/dsc4109.jpg','/assets/photos/espaces/dsc4147.jpg'],
 } as const;
 
 // Mapping chambre -> dossier (à ajuster si besoin)
 export const ROOM_FOLDERS = {
-  double: DRIVE_FOLDERS.folder1,
+  double: DRIVE_FOLDERS.folder3,
   twin: DRIVE_FOLDERS.folder2,
-  triple: DRIVE_FOLDERS.folder3,
+  triple: DRIVE_FOLDERS.folder1,
 } as const;
 
 // Vidéo du hero: fichier compressé à placer dans public/assets/video/hero.mp4
