@@ -15,6 +15,14 @@ interface GalleryImage {
   span?: 'wide' | 'tall' | 'large' | 'normal';
 }
 
+const GROUP_ALT: Record<string, string> = {
+  terrasse: 'Terrasse du Riad Dar Pa Labzioui',
+  salons: 'Salon marocain du Riad Dar Pa Labzioui',
+  patio: 'Patio et escaliers du Riad Dar Pa Labzioui',
+  repas: 'Cuisine marocaine au Riad Dar Pa Labzioui',
+  details: 'Ambiance et détails du Riad Dar Pa Labzioui',
+};
+
 const GALLERY_IMAGES: GalleryImage[] = [
   ...DRIVE_FOLDERS.espaces.map((id, i): GalleryImage => ({
     src: driveImg(id, 1600),
@@ -57,14 +65,6 @@ const GALLERY_IMAGES: GalleryImage[] = [
 ];
 
 
-
-const GROUP_ALT: Record<string, string> = {
-  terrasse: 'Terrasse du Riad Dar Pa Labzioui',
-  salons: 'Salon marocain du Riad Dar Pa Labzioui',
-  patio: 'Patio et escaliers du Riad Dar Pa Labzioui',
-  repas: 'Cuisine marocaine au Riad Dar Pa Labzioui',
-  details: 'Ambiance et détails du Riad Dar Pa Labzioui',
-};
 
 const CATEGORIES = [
 { key: 'all', labelFr: 'Tout voir', labelEn: 'All', labelAr: 'الكل' },
