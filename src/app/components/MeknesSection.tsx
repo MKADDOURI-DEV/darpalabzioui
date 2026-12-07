@@ -6,7 +6,7 @@ const LANDMARKS = [
   id: 'landmark-001',
   name: 'Bab Mansour',
   desc: 'La porte monumentale la plus impressionnante du Maroc, chef-d\'œuvre de l\'architecture mérinide.',
-  image: "https://img.rocket.new/generatedImages/rocket_gen_img_1bb29ba93-1769188433041.png",
+  image: "/assets/images/bab-mansour.jpg",
   alt: 'Bab Mansour porte monumentale de Meknès avec arches décorées de zellige et calligraphie arabe'
 },
 {
